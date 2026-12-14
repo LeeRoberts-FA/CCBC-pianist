@@ -1,0 +1,583 @@
+{
+  "01_format0_running_status.mid": {
+    "size": 48,
+    "sha256": "3a9a785c4c7ba89898d8df76302094ffde550e6ade3100527b5a26ece933e18e",
+    "header_sig": "MThd",
+    "header_len": 6,
+    "format": 0,
+    "header_tracks": 1,
+    "division_raw": 480,
+    "division": "480 PPQ",
+    "mtrk_chunks_read": 1,
+    "events": [
+      [
+        0,
+        0,
+        "tempo 500000 us/qn"
+      ],
+      [
+        0,
+        0,
+        "note-on ch1 60 64"
+      ],
+      [
+        0,
+        0,
+        "note-on ch1 64 64"
+      ],
+      [
+        0,
+        480,
+        "note-off ch1 60 0"
+      ],
+      [
+        0,
+        480,
+        "note-off ch1 64 0"
+      ]
+    ],
+    "features": [
+      "running_status"
+    ],
+    "tempo_events": [
+      [
+        0,
+        500000
+      ]
+    ],
+    "prediction": "ACCEPT (2 note-on events)",
+    "timeline": [
+      {
+        "time_s": 0.0,
+        "status": "0x90",
+        "data1": 60,
+        "data2": 64
+      },
+      {
+        "time_s": 0.0,
+        "status": "0x90",
+        "data1": 64,
+        "data2": 64
+      },
+      {
+        "time_s": 0.5,
+        "status": "0x80",
+        "data1": 60,
+        "data2": 0
+      },
+      {
+        "time_s": 0.5,
+        "status": "0x80",
+        "data1": 64,
+        "data2": 0
+      }
+    ]
+  },
+  "02_format1_multitrack.mid": {
+    "size": 76,
+    "sha256": "0c17429de2ed9c116b5bd1015b86ef84a4748aecd8c0a774cdebfde9fa6d20db",
+    "header_sig": "MThd",
+    "header_len": 6,
+    "format": 1,
+    "header_tracks": 3,
+    "division_raw": 480,
+    "division": "480 PPQ",
+    "mtrk_chunks_read": 3,
+    "events": [
+      [
+        0,
+        0,
+        "tempo 500000 us/qn"
+      ],
+      [
+        1,
+        0,
+        "note-on ch1 60 64"
+      ],
+      [
+        1,
+        480,
+        "note-off ch1 60 0"
+      ],
+      [
+        2,
+        240,
+        "note-on ch2 67 64"
+      ],
+      [
+        2,
+        720,
+        "note-off ch2 67 0"
+      ]
+    ],
+    "features": [
+      "format1_multitrack",
+      "source_channel_not_1"
+    ],
+    "tempo_events": [
+      [
+        0,
+        500000
+      ]
+    ],
+    "prediction": "ACCEPT (2 note-on events)",
+    "timeline": [
+      {
+        "time_s": 0.0,
+        "status": "0x90",
+        "data1": 60,
+        "data2": 64
+      },
+      {
+        "time_s": 0.25,
+        "status": "0x90",
+        "data1": 67,
+        "data2": 64
+      },
+      {
+        "time_s": 0.5,
+        "status": "0x80",
+        "data1": 60,
+        "data2": 0
+      },
+      {
+        "time_s": 0.75,
+        "status": "0x80",
+        "data1": 67,
+        "data2": 0
+      }
+    ]
+  },
+  "03_tempo_change.mid": {
+    "size": 58,
+    "sha256": "3f52b1c8ae95fd1bf6d97cc923fde17a23d130d8a5fdf66f9df757384d6b728b",
+    "header_sig": "MThd",
+    "header_len": 6,
+    "format": 0,
+    "header_tracks": 1,
+    "division_raw": 480,
+    "division": "480 PPQ",
+    "mtrk_chunks_read": 1,
+    "events": [
+      [
+        0,
+        0,
+        "tempo 500000 us/qn"
+      ],
+      [
+        0,
+        0,
+        "note-on ch1 60 64"
+      ],
+      [
+        0,
+        480,
+        "note-off ch1 60 0"
+      ],
+      [
+        0,
+        480,
+        "tempo 1000000 us/qn"
+      ],
+      [
+        0,
+        480,
+        "note-on ch1 62 64"
+      ],
+      [
+        0,
+        960,
+        "note-off ch1 62 0"
+      ]
+    ],
+    "features": [
+      "tempo_change"
+    ],
+    "tempo_events": [
+      [
+        0,
+        500000
+      ],
+      [
+        480,
+        1000000
+      ]
+    ],
+    "prediction": "ACCEPT (2 note-on events)",
+    "timeline": [
+      {
+        "time_s": 0.0,
+        "status": "0x90",
+        "data1": 60,
+        "data2": 64
+      },
+      {
+        "time_s": 0.5,
+        "status": "0x80",
+        "data1": 60,
+        "data2": 0
+      },
+      {
+        "time_s": 0.5,
+        "status": "0x90",
+        "data1": 62,
+        "data2": 64
+      },
+      {
+        "time_s": 1.5,
+        "status": "0x80",
+        "data1": 62,
+        "data2": 0
+      }
+    ]
+  },
+  "04_cc64_sustain.mid": {
+    "size": 55,
+    "sha256": "1ccbc4c0dad6f7484bcec9e779cd1f36c7846f271134d0f4c2bee9ed05bb7672",
+    "header_sig": "MThd",
+    "header_len": 6,
+    "format": 0,
+    "header_tracks": 1,
+    "division_raw": 480,
+    "division": "480 PPQ",
+    "mtrk_chunks_read": 1,
+    "events": [
+      [
+        0,
+        0,
+        "tempo 500000 us/qn"
+      ],
+      [
+        0,
+        0,
+        "cc ch1 64 127"
+      ],
+      [
+        0,
+        0,
+        "note-on ch1 60 64"
+      ],
+      [
+        0,
+        240,
+        "note-off ch1 60 0"
+      ],
+      [
+        0,
+        480,
+        "cc ch1 7 100 (dropped by decoder)"
+      ],
+      [
+        0,
+        480,
+        "cc ch1 64 0"
+      ]
+    ],
+    "features": [
+      "cc64_sustain"
+    ],
+    "tempo_events": [
+      [
+        0,
+        500000
+      ]
+    ],
+    "prediction": "ACCEPT (1 note-on events)",
+    "timeline": [
+      {
+        "time_s": 0.0,
+        "status": "0xB0",
+        "data1": 64,
+        "data2": 127
+      },
+      {
+        "time_s": 0.0,
+        "status": "0x90",
+        "data1": 60,
+        "data2": 64
+      },
+      {
+        "time_s": 0.25,
+        "status": "0x80",
+        "data1": 60,
+        "data2": 0
+      },
+      {
+        "time_s": 0.5,
+        "status": "0xB0",
+        "data1": 64,
+        "data2": 0
+      }
+    ]
+  },
+  "05_note_on_velocity_zero.mid": {
+    "size": 42,
+    "sha256": "81ff8154162d05e02ed8b4129dd94ec3e364387b989a1c2832b5e9fbfd8f9a7c",
+    "header_sig": "MThd",
+    "header_len": 6,
+    "format": 0,
+    "header_tracks": 1,
+    "division_raw": 480,
+    "division": "480 PPQ",
+    "mtrk_chunks_read": 1,
+    "events": [
+      [
+        0,
+        0,
+        "tempo 500000 us/qn"
+      ],
+      [
+        0,
+        0,
+        "note-on ch1 60 64"
+      ],
+      [
+        0,
+        480,
+        "note-on ch1 60 0"
+      ]
+    ],
+    "features": [
+      "note_on_velocity_zero"
+    ],
+    "tempo_events": [
+      [
+        0,
+        500000
+      ]
+    ],
+    "prediction": "ACCEPT (1 note-on events)",
+    "timeline": [
+      {
+        "time_s": 0.0,
+        "status": "0x90",
+        "data1": 60,
+        "data2": 64
+      },
+      {
+        "time_s": 0.5,
+        "status": "0x80",
+        "data1": 60,
+        "data2": 0
+      }
+    ]
+  },
+  "06_running_status_ppq96.mid": {
+    "size": 45,
+    "sha256": "32220a8f2e1f842297bc868e1a0118c2360e561cbf47646006d6391daf32c626",
+    "header_sig": "MThd",
+    "header_len": 6,
+    "format": 0,
+    "header_tracks": 1,
+    "division_raw": 96,
+    "division": "96 PPQ",
+    "mtrk_chunks_read": 1,
+    "events": [
+      [
+        0,
+        0,
+        "note-on ch1 60 64"
+      ],
+      [
+        0,
+        96,
+        "note-on ch1 62 64"
+      ],
+      [
+        0,
+        192,
+        "note-on ch1 64 64"
+      ],
+      [
+        0,
+        288,
+        "note-on ch1 60 0"
+      ],
+      [
+        0,
+        288,
+        "note-on ch1 62 0"
+      ],
+      [
+        0,
+        288,
+        "note-on ch1 64 0"
+      ]
+    ],
+    "features": [
+      "note_on_velocity_zero",
+      "running_status"
+    ],
+    "tempo_events": [],
+    "prediction": "ACCEPT (3 note-on events)",
+    "timeline": [
+      {
+        "time_s": 0.0,
+        "status": "0x90",
+        "data1": 60,
+        "data2": 64
+      },
+      {
+        "time_s": 0.5,
+        "status": "0x90",
+        "data1": 62,
+        "data2": 64
+      },
+      {
+        "time_s": 1.0,
+        "status": "0x90",
+        "data1": 64,
+        "data2": 64
+      },
+      {
+        "time_s": 1.5,
+        "status": "0x80",
+        "data1": 60,
+        "data2": 0
+      },
+      {
+        "time_s": 1.5,
+        "status": "0x80",
+        "data1": 62,
+        "data2": 0
+      },
+      {
+        "time_s": 1.5,
+        "status": "0x80",
+        "data1": 64,
+        "data2": 0
+      }
+    ]
+  },
+  "07_truncated.mid": {
+    "size": 43,
+    "sha256": "f9ef08cc361994f737ad43198a7db61166d0f5d7ba2ced00f81f4ad7b8fa1aff",
+    "header_sig": "MThd",
+    "header_len": 6,
+    "format": 0,
+    "header_tracks": 1,
+    "division_raw": 480,
+    "division": "480 PPQ",
+    "mtrk_chunks_read": 0,
+    "events": [],
+    "features": [],
+    "tempo_events": [],
+    "prediction": "REJECT \"Truncated MIDI track.\""
+  },
+  "08_format2.mid": {
+    "size": 35,
+    "sha256": "87c4a96f63567526bb525b383e27b80cc52a7012d17becf221f182fd3a200049",
+    "header_sig": "MThd",
+    "header_len": 6,
+    "format": 2,
+    "header_tracks": 1,
+    "division_raw": 480,
+    "division": "480 PPQ",
+    "prediction": "REJECT \"Only MIDI formats 0 and 1 are supported.\""
+  },
+  "09_smpte_division.mid": {
+    "size": 35,
+    "sha256": "395d9361249de4147ca2c8f5b23dc83843fa27841746de30e7e6b71bb6d5e3fa",
+    "header_sig": "MThd",
+    "header_len": 6,
+    "format": 0,
+    "header_tracks": 1,
+    "division_raw": 59176,
+    "division": "SMPTE 0xE728",
+    "prediction": "REJECT \"SMPTE timing is not supported; export using ticks per quarter note.\""
+  },
+  "10_bad_header.mid": {
+    "size": 48,
+    "sha256": "aca328c7ef81668528148fa4e8f62b9023dff3818089f370f2215108177bb7a3",
+    "header_sig": "XThd",
+    "prediction": "REJECT \"This is not a Standard MIDI File.\""
+  },
+  "11_sysex_skipped.mid": {
+    "size": 48,
+    "sha256": "9384518cd72796f28016c61a869623698d4b0c6b5b916ec83602d32e060ef0fa",
+    "header_sig": "MThd",
+    "header_len": 6,
+    "format": 0,
+    "header_tracks": 1,
+    "division_raw": 480,
+    "division": "480 PPQ",
+    "mtrk_chunks_read": 1,
+    "events": [
+      [
+        0,
+        0,
+        "tempo 500000 us/qn"
+      ],
+      [
+        0,
+        0,
+        "sysex (skipped by decoder)"
+      ],
+      [
+        0,
+        0,
+        "note-on ch1 60 64"
+      ],
+      [
+        0,
+        480,
+        "note-off ch1 60 0"
+      ]
+    ],
+    "features": [
+      "sysex"
+    ],
+    "tempo_events": [
+      [
+        0,
+        500000
+      ]
+    ],
+    "prediction": "ACCEPT (1 note-on events)",
+    "timeline": [
+      {
+        "time_s": 0.0,
+        "status": "0x90",
+        "data1": 60,
+        "data2": 64
+      },
+      {
+        "time_s": 0.5,
+        "status": "0x80",
+        "data1": 60,
+        "data2": 0
+      }
+    ]
+  },
+  "12_no_playable_notes.mid": {
+    "size": 37,
+    "sha256": "af59d393402c4553dd063992dc626eb8d4c878f27d2618ba58d067e8906b0e51",
+    "header_sig": "MThd",
+    "header_len": 6,
+    "format": 0,
+    "header_tracks": 1,
+    "division_raw": 480,
+    "division": "480 PPQ",
+    "mtrk_chunks_read": 1,
+    "events": [
+      [
+        0,
+        0,
+        "tempo 500000 us/qn"
+      ],
+      [
+        0,
+        0,
+        "cc ch1 7 100 (dropped by decoder)"
+      ]
+    ],
+    "features": [],
+    "tempo_events": [
+      [
+        0,
+        500000
+      ]
+    ],
+    "prediction": "REJECT \"No playable piano notes were found.\""
+  }
+}

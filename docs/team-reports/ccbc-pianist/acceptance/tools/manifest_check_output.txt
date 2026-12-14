@@ -1,0 +1,13 @@
+OK   01_format0_running_status.mid: format=0 tracks=1 / 1 division=480 PPQ sha256=3a9a785c4c7ba898... predicted=ACCEPT (2 note-on events)
+OK   02_format1_multitrack.mid: format=1 tracks=3 / 3 division=480 PPQ sha256=0c17429de2ed9c11... predicted=ACCEPT (2 note-on events)
+OK   03_tempo_change.mid: format=0 tracks=1 / 1 division=480 PPQ sha256=3f52b1c8ae95fd1b... predicted=ACCEPT (2 note-on events)
+OK   04_cc64_sustain.mid: format=0 tracks=1 / 1 division=480 PPQ sha256=1ccbc4c0dad6f748... predicted=ACCEPT (1 note-on events)
+OK   05_note_on_velocity_zero.mid: format=0 tracks=1 / 1 division=480 PPQ sha256=81ff8154162d05e0... predicted=ACCEPT (1 note-on events)
+OK   06_running_status_ppq96.mid: format=0 tracks=1 / 1 division=96 PPQ sha256=32220a8f2e1f8422... predicted=ACCEPT (3 note-on events)
+OK   07_truncated.mid: format=0 tracks=1 / 0 division=480 PPQ sha256=f9ef08cc361994f7... predicted=REJECT "Truncated MIDI track."
+OK   08_format2.mid: format=2 tracks=1 / not read (rejected at header) division=480 PPQ sha256=87c4a96f63567526... predicted=REJECT "Only MIDI formats 0 and 1 are supported."
+OK   09_smpte_division.mid: format=0 tracks=1 / not read (rejected at header) division=SMPTE 0xE728 (-25 fps, 40 ticks/frame) sha256=395d9361249de414... predicted=REJECT "SMPTE timing is not supported; export using ticks per quarter note."
+OK   10_bad_header.mid: format=n/a tracks=n/a division=n/a sha256=aca328c7ef816685... predicted=REJECT "This is not a Standard MIDI File."
+OK   11_sysex_skipped.mid: format=0 tracks=1 / 1 division=480 PPQ sha256=9384518cd72796f2... predicted=ACCEPT (1 note-on events)
+OK   12_no_playable_notes.mid: format=0 tracks=1 / 1 division=480 PPQ sha256=af59d393402c4553... predicted=REJECT "No playable piano notes were found."
+checked=12 failures=0
