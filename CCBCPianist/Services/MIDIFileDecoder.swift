@@ -167,11 +167,20 @@ struct MIDIFileDecoder {
         guard raw.contains(where: { $0.status == 0x90 && $0.d2 > 0 }) else {
             throw MIDIFileError.invalid("No playable piano notes were found.")
         }
+        // A single ordering key avoids comparison cycles when note releases,
+        // note attacks and sustain messages all share the same tick.
+        func eventPriority(_ status: UInt8) -> Int {
+            switch status {
+            case 0x80: return 0 // Release the previous note before a re-attack.
+            case 0xB0: return 1 // Apply pedal changes before the new attack.
+            default: return 2
+            }
+        }
         raw.sort {
             if $0.tick != $1.tick { return $0.tick < $1.tick }
-            // At exactly the same tick, release before re-articulation.
-            if $0.status == 0x80 && $1.status == 0x90 { return true }
-            if $0.status == 0x90 && $1.status == 0x80 { return false }
+            let left = eventPriority($0.status)
+            let right = eventPriority($1.status)
+            if left != right { return left < right }
             return $0.order < $1.order
         }
         tempos.sort {
