@@ -39,6 +39,26 @@ do {
         // Correct: malformed input rejected before performing.
     }
 
+    // Exercise all input orders at a re-articulation, including a zero-velocity
+    // note-on (a release), while preserving controller order within the tick.
+    let simultaneous: [[UInt8]] = [
+        [0, 0x90, 60, 0],
+        [0, 0xB0, 64, 127, 0, 0xB0, 64, 0],
+        [0, 0x90, 60, 64]
+    ]
+    for order in [[0, 1, 2], [0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1], [2, 1, 0]] {
+        let retriggerTrack: [UInt8] = [0, 0x90, 60, 64, 0x83, 0x60, 0xB0, 64, 127]
+            + order.flatMap { simultaneous[$0] }
+            + [0x83, 0x60, 0x80, 60, 0, 0, 0xFF, 0x2F, 0]
+        let retriggerFile = Array(bytes.prefix(18)) + be32(retriggerTrack.count) + retriggerTrack
+        let decoded = try MIDIFileDecoder.parse(Data(retriggerFile))
+        let atRetrigger = decoded.filter { abs($0.time - 0.5) < 0.000001 }
+        precondition(atRetrigger.map(\.status) == [0x80, 0xB0, 0xB0, 0xB0, 0x90],
+                     "Same-tick release, sustain and re-attack must order consistently")
+        precondition(atRetrigger.map(\.data2) == [0, 127, 127, 0, 64],
+                     "Preserve the source order of simultaneous pedal messages")
+    }
+
     let test = MIDIFileDecoder.fourNoteTest()
     precondition(test.count == 8 && test.filter(\.isNoteOn).count == 4)
     print("MIDI PARSER SMOKE TEST PASSED")
