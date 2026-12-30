@@ -1,14 +1,14 @@
 # CCBC AI Pianist — physical acceptance protocol (MacBook Neo + Korg KRONOS)
 
-- Task: CCBC-PIANIST-A-ACCEPTANCE-PACK (role: physical integration / QA worker)
+- Task: CCBC-PIANIST-A-ACCEPTANCE-PACK
 - Status: **proposed**. Nothing in this protocol has been run. No MacBook, KRONOS or app was touched while writing it.
-- Source basis: LeeRoberts-FA/CCBC-pianist main 203052832737af36549019756ced44b4254c9938 (read-only), README.md:28-37, ContentView.swift:816-850, and the unresolved acceptance items 1-10 in /workspace/teams/ccbc-pianist/reports/2026-12-13-status-audit.md.
+- Source basis: LeeRoberts-FA/CCBC-pianist main 203052832737af36549019756ced44b4254c9938 (read-only), README.md:28-37, ContentView.swift:816-850, and the unresolved acceptance items 1-10 in reports/2026-12-13-status-audit.md.
 - Written: Sunday, Dec 13, 2026 (CT).
 
 ## Rules for every session
 
 1. **Approval:** every step marked **[requires Lee or church operator approval]** may be done only by Lee or the church operator, or by someone they have approved for that exact session. Preparing this document did not need approval; running it does.
-2. **Day:** do not schedule or run any step on a Sunday (Lee's church and family day) or during worship, rehearsal or other church use.
+2. **Day:** do not schedule or run any step during worship, rehearsal or other church use.
 3. **Safety — low level plus hardware mute:** before any note is sent, turn the KRONOS volume and the sanctuary soundboard / PA down to a very low level. Keep a person at the KRONOS volume control or the soundboard mute for the whole session. If the Mac or the app freezes, or STOP does not silence the sound, mute at the KRONOS or the soundboard. Software STOP is not a substitute for hardware mute (README:35, ContentView.swift:850).
 4. **No changes:** do not modify the KRONOS operating system, programs or settings beyond choosing a piano Program and checking MIDI channel 1 (README:32). Do not change macOS settings beyond what Lee decides for launching an unsigned app.
 5. **Material:** use only the built-in original four-note C–E–G–C test, the synthetic fixtures in fixtures/, or arrangements the church is authorized to use. The 2008 LifeWay Baptist Hymnal is a numbering reference only, not a license (README:37).
@@ -16,7 +16,7 @@
 
 ## Stage 0 — MacBook Neo launch check (Task D, unresolved item 1)
 
-All Stage 0 steps **[requires Lee or church operator approval]**; not on a Sunday.
+All Stage 0 steps **[requires Lee or church operator approval]**; not during worship.
 
 | Step | Action | Expected result | Pass/Fail | Evidence to capture |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ All Stage 0 steps **[requires Lee or church operator approval]**; not on a Sunda
 
 ## Stage 1 — Mac sampled-piano output (unresolved item 8)
 
-All Stage 1 steps **[requires Lee or church operator approval]**; not on a Sunday. Keep Mac output volume low.
+All Stage 1 steps **[requires Lee or church operator approval]**; not during worship. Keep Mac output volume low.
 
 | Step | Action | Expected result | Pass/Fail | Evidence to capture |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ All Stage 1 steps **[requires Lee or church operator approval]**; not on a Sunda
 
 ## Stage 2 — USB-MIDI connection and KRONOS discovery (unresolved item 2)
 
-All Stage 2 steps **[requires Lee or church operator approval]**; not on a Sunday.
+All Stage 2 steps **[requires Lee or church operator approval]**; not during worship.
 
 | Step | Action | Expected result | Pass/Fail | Evidence to capture |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@ All Stage 2 steps **[requires Lee or church operator approval]**; not on a Sunda
 
 ## Stage 3 — Four-note test on the KRONOS (unresolved item 3)
 
-All Stage 3 steps **[requires Lee or church operator approval]**; not on a Sunday. Low level plus hardware mute.
+All Stage 3 steps **[requires Lee or church operator approval]**; not during worship. Low level plus hardware mute.
 
 | Step | Action | Expected result | Pass/Fail | Evidence to capture |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ All Stage 3 steps **[requires Lee or church operator approval]**; not on a Sunda
 
 ## Stage 4 — Timing and tempo (unresolved item 4)
 
-All Stage 4 steps **[requires Lee or church operator approval]**; not on a Sunday. Low level plus hardware mute.
+All Stage 4 steps **[requires Lee or church operator approval]**; not during worship. Low level plus hardware mute.
 
 | Step | Action | Expected result | Pass/Fail | Evidence to capture |
 |---|---|---|---|---|
@@ -68,7 +68,7 @@ All Stage 4 steps **[requires Lee or church operator approval]**; not on a Sunda
 
 ## Stage 5 — Sustain (CC64) and chords (unresolved item 5)
 
-All Stage 5 steps **[requires Lee or church operator approval]**; not on a Sunday. Low level plus hardware mute.
+All Stage 5 steps **[requires Lee or church operator approval]**; not during worship. Low level plus hardware mute.
 
 | Step | Action | Expected result | Pass/Fail | Evidence to capture |
 |---|---|---|---|---|
@@ -78,7 +78,7 @@ All Stage 5 steps **[requires Lee or church operator approval]**; not on a Sunda
 
 ## Stage 6 — Pause, resume, STOP ALL NOTES (unresolved item 6)
 
-All Stage 6 steps **[requires Lee or church operator approval]**; not on a Sunday. Low level plus hardware mute.
+All Stage 6 steps **[requires Lee or church operator approval]**; not during worship. Low level plus hardware mute.
 
 | Step | Action | Expected result | Pass/Fail | Evidence to capture |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@ All Stage 6 steps **[requires Lee or church operator approval]**; not on a Sunda
 
 ## Stage 7 — Disconnect handling (unresolved item 7)
 
-All Stage 7 steps **[requires Lee or church operator approval]**; not on a Sunday. Low level plus hardware mute.
+All Stage 7 steps **[requires Lee or church operator approval]**; not during worship. Low level plus hardware mute.
 
 | Step | Action | Expected result | Pass/Fail | Evidence to capture |
 |---|---|---|---|---|
@@ -100,7 +100,7 @@ All Stage 7 steps **[requires Lee or church operator approval]**; not on a Sunda
 
 ## Stage 8 — Approval gate at runtime (unresolved item 9)
 
-All Stage 8 steps **[requires Lee or church operator approval]**; not on a Sunday. Low level plus hardware mute.
+All Stage 8 steps **[requires Lee or church operator approval]**; not during worship. Low level plus hardware mute.
 
 | Step | Action | Expected result | Pass/Fail | Evidence to capture |
 |---|---|---|---|---|
@@ -113,7 +113,7 @@ All Stage 8 steps **[requires Lee or church operator approval]**; not on a Sunda
 
 ## Stage 9 — Licensed or public-domain arrangement material (unresolved item 10)
 
-Step 9.1 is a records/decision step. Steps 9.2-9.3 **[requires Lee or church operator approval]**; not on a Sunday.
+Step 9.1 is a records/decision step. Steps 9.2-9.3 **[requires Lee or church operator approval]**; not during worship.
 
 | Step | Action | Expected result | Pass/Fail | Evidence to capture |
 |---|---|---|---|---|

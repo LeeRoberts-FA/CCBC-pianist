@@ -2,7 +2,7 @@
 
 - Task: CCBC-PIANIST-A-ACCEPTANCE-PACK. Status: **blank template, proposed**. No step has been run.
 - Protocol: PROTOCOL.md (same folder). Source: CCBC-pianist main 203052832737af36549019756ced44b4254c9938.
-- Every step below requires Lee or church operator approval and must not be run on a Sunday. Safety: low KRONOS/PA level, and a person at the hardware mute throughout.
+- Every step below requires Lee or church operator approval and must not be run during worship. Safety: low KRONOS/PA level, and a person at the hardware mute throughout.
 
 ## Session record
 
